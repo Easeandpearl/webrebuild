@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[26401,["/_next/static/chunks/8f482d91772322ab.js","/_next/static/chunks/501fb1d919cb7f83.js"],"ViewportBoundary"]
+4:I[26401,["/_next/static/chunks/8f482d91772322ab.js","/_next/static/chunks/501fb1d919cb7f83.js"],"MetadataBoundary"]
+5:"$Sreact.suspense"
+0:{"buildId":"ZA8_nQHPcNtwtQ0VZL4eC","rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":"$@3"}],["$","div",null,{"hidden":true,"children":["$","$L4",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":"$@6"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"loading":null,"isPartial":false}
+3:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+6:[["$","title","0",{"children":"AMIR IMPEX | Premium Export & Import House"}],["$","meta","1",{"name":"description","content":"Ethiopia's trusted partner for global trade - specializing in quality pulses, sesame seeds, beans, and agricultural products."}],["$","meta","2",{"name":"generator","content":"v0.app"}],["$","meta","3",{"name":"keywords","content":"export,import,Ethiopia,pulses,sesame seeds,beans,agricultural products,global trade"}]]
