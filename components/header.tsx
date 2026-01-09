@@ -2,7 +2,8 @@
 
 import { useState, useEffect } from "react"
 import Link from "next/link"
-import { Menu, X, Leaf } from "lucide-react"
+import Image from "next/image"
+import { Menu, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 
@@ -39,13 +40,24 @@ export function Header() {
           <Link href="#home" className="flex items-center gap-3 group">
             <div
               className={cn(
-                "p-2 rounded-xl transition-all duration-300 group-hover:scale-110",
-                isScrolled ? "bg-primary/10" : "bg-card/20 backdrop-blur-sm",
-              )}
+                " relative w-12 h-12 overflow-hidden rounded-full transition-all duration-300 group-hover:scale-110", 
+                isScrolled ? "bg-primary/10" :"bg-card/20 backdrop-blur-sm")}
+              // className={cn(
+              //   "p-2 rounded-xl transition-all duration-300 group-hover:scale-110",
+              //   isScrolled ? "bg-primary/10" : "bg-card/20 backdrop-blur-sm",
+              // )}
             >
-              <Leaf
-                className={cn("w-6 h-6 transition-colors", isScrolled ? "text-primary" : "text-primary-foreground")}
+              <Image
+                src="/logo.jpg"
+                alt="AMIR IMPEX Logo"
+                width={48}
+                height={48}
+                className="w-full h-full object-cover"
+                priority
               />
+              {/* <Leaf
+                className={cn("w-6 h-6 transition-colors", isScrolled ? "text-primary" : "text-primary-foreground")}
+              /> */}
             </div>
             <span
               className={cn(
