@@ -34,6 +34,16 @@ const galleryImages = [
     alt: "Palmoil(MALAYSIA)",
     span: "col-span-1 row-span-1",
   },
+  {
+    src: "/sesame.mp4",
+    alt: "Sesame Seeds",
+    span: "col-span-1 row-span-1",
+  },
+  {
+    src: "/kidney beans.mp4",
+    alt: "Kidney Beans",
+    span: "col-span-1 row-span-1",
+  }
   // {
   //   src: "/variety-kidney-beans.jpg",
   //   alt: "Packed Kidney Beans",
@@ -90,28 +100,42 @@ export function Gallery() {
 
         {/* Gallery Grid */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 lg:gap-6">
-          {galleryImages.map((image, index) => (
+          {galleryImages.map((image, index) => {
+            const isVideo = image.src.endsWith(".mp4")||image.src.endsWith(".webm");
+            return (
             <div
               key={index}
               className={`relative overflow-hidden rounded-2xl lg:rounded-3xl ${image.span} transition-all duration-700 ${
                 isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
               }`}
+
               style={{ transitionDelay: `${index * 100}ms` }}
             >
               <div className={`relative overflow-hidden ${image.span} aspect-[4/3]`}>
-              {/* // aspect-square w-full h-full min-h-[200px]"> */}
+              {isVideo ? (
+                <video
+                  src={image.src}
+                  className="w-full h full object-cover transition-transform duration-700 hover:scale-110"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                />
+              ) : (
                 <Image
                   src={image.src || "/placeholder.svg"}
                   alt={image.alt}
                   fill
                   className="object-cover transition-transform duration-700 hover:scale-110"
                 />
+              )}
                 <div className="absolute inset-0 bg-gradient-to-t from-foreground/50 via-transparent to-transparent opacity-0 hover:opacity-100 transition-opacity duration-500 flex items-end p-4 lg:p-6">
                   <span className="text-primary-foreground font-medium text-sm lg:text-base">{image.alt}</span>
                 </div>
               </div>
             </div>
-          ))}
+            )
+ })}
         </div>
       </div>
     </section>
